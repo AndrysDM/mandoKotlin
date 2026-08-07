@@ -1,0 +1,10 @@
+{
+  "host": "0.0.0.0",
+  "port": 8080,
+  "discovery_port": 45678,
+  "discovery_enabled": true,
+  "ping_interval": 2.0,
+  "auth_enabled": false,
+  "pin_code": "",
+  "max_clients": 1
+}
